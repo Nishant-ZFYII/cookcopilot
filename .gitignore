@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+condaenv.*.requirements.txt
+
+# secrets
+.env
+
+# generated data
+data/raw_videos/
+data/derived/

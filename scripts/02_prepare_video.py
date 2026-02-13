@@ -1,0 +1,1 @@
+"""Prepare video script scaffolding."""

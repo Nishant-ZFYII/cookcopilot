@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cookcopilot"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "python-dotenv",
+  "inference",
+  "supervision",
+  "opencv-python",
+  "numpy",
+  "yt-dlp",
+  "faster-whisper",
+]
+
+[project.scripts]
+cookcopilot-smoke = "cookcopilot.smoke:main"
+
+[tool.setuptools]
+packages = [
+  "cookcopilot",
+  "cookcopilot.audio",
+  "cookcopilot.ingest",
+  "cookcopilot.ui",
+  "cookcopilot.videogpt",
+  "cookcopilot.vision",
+]

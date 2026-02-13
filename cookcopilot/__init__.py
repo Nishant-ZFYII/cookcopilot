@@ -1,0 +1,1 @@
+"""cookcopilot package."""
